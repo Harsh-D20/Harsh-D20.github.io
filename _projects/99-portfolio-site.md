@@ -5,6 +5,6 @@ description: >
   Integrated Jekyll to allow for easier updates.
 tech_stack: HTML/CSS/JavaScript, GitHub Pages
 links:
-  - label: Site
-    url: "#"
+  - label: GitHub
+    url: https://github.com/Harsh-D20/Harsh-D20.github.io
 ---

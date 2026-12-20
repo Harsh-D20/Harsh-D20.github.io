@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<section id="education" class="education container">
+  <h2>Education</h2>
+  <div class="education-list">
+    {% for item in site.data.education %}
+      <div class="education-item">
+        <h3> {{ item.school }}, {{ item.city }} </h3>
+        <p> <b>Degree:</b> {{ item.degree }}, {{ item.field }} </p>
+        <p> <b>Attended:</b> {{ item.dateRange }} </p>
+        {% if item.honors %}
+          <p> <b>Honors:</b> {{ item.honors }} </p>
+        {% endif %}
+        <p> <b>Courses:</b> {{ item.courses }} </p>
+      </div>
+      <hr>
+    {% endfor %}
+  </div>
+</section>
