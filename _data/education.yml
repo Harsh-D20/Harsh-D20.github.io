@@ -1,0 +1,40 @@
+- school: Cornell University
+  city: Ithaca, NY
+  degree: Master of Engineering
+  field: Computer Science, specializing in AI/ML
+  dateRange: August 2026 - May 2027
+  honors:
+  courses:
+    Software Engineering in the Era of ML, 
+    Systems of Large-scale Machine Learning,
+    Systems Programming, Software Testing
+
+- school: University of Maryland
+  city: College Park, MD
+  degree: Bachelor of Science
+  field: Computer Science, with minors in Statistics and Astronomy
+  dateRange: August 2023 - May 2026
+  honors: >
+    Dean's List (3.5+ GPA) for all six semesters
+  courses: >
+    Machine Learning, Deep Learning and Computer Vision, Natural Language Processing,
+    Software Engineering, Graph Theory, Advanced Data Structures, Algorithms, 
+    Human-Robot Interaction, Computer Systems, Data Science, Probability and Statistics, 
+    Linear Algebra, Multivariable Calculus, Statistical Computing
+
+- school: South Brunswick High School
+  city: Monmouth Junction, NJ
+  degree: High School Diploma
+  field: Computer Science Focus
+  dateRange: September 2019 - June 2023
+  honors: >
+    AP Scholar with Distinction, 
+    National Honor Society, 
+    Seal of Biliteracy in French, 
+    SAT 1550 / 1600,
+    Computer Science Honor Society, 
+    French Honor Society
+  courses: >
+    AP Computer Science A (5/5), AP Calculus AB (5/5 on BC exam), AP Statistics (4/5), 
+    AP French (3/5), AP English Literature (5/5)
+    

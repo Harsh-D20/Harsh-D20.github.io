@@ -1,6 +1,11 @@
 title: Harsh Desai
 description: "Harsh Desai's Portfolio"
 url: "https://harshdesai.cv"
+author:
+  name: Harsh Desai
+
+plugins:
+  - jekyll-feed
 
 collections:
   projects:
@@ -8,7 +13,16 @@ collections:
 
 markdown: kramdown
 
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:title
+
 exclude:
   - README.md
+  - CLAUDE.md
   - Gemfile
   - Gemfile.lock

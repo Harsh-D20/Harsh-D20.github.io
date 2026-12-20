@@ -1,0 +1,21 @@
+---
+layout: default
+title: Blog
+---
+<section id="blog" class="blog container">
+  <h2>Blog</h2>
+  <p><a class="btn small outline" href="{{ '/feed.xml' | relative_url }}">Subscribe via RSS</a></p>
+  {% if site.posts.size > 0 %}
+    <ul class="post-list">
+      {% for post in site.posts %}
+        <li>
+          <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+          <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+          <p>{{ post.excerpt | strip_html | truncatewords: 40 }}</p>
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No posts yet. Check back soon!</p>
+  {% endif %}
+</section>

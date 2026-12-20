@@ -6,13 +6,13 @@ layout: default
   <div class="hero-content">
     <h1>Hi, I'm <span class="accent">Harsh</span>!</h1>
     <p> {{ site.data.about.tagline }} </p>
-    <button class="cta-menu-toggle" aria-label="Toggle menu">Menu</button>
-    <div class="cta-row" id="cta-menu">
+    <!-- <button class="cta-menu-toggle" aria-label="Toggle menu">Links</button> -->
+    <!-- <div class="cta-row" id="cta-menu"> -->
       <a class="btn primary" href="Harsh-Desai-Resume.pdf" download>Download Resume</a>
-      <a class="btn primary" href="#projects">View Projects</a>
+      <!-- <a class="btn primary" href="#projects">View Projects</a> -->
       <a class='btn primary' href="https://github.com/Harsh-D20" aria-label="GitHub">GitHub</a>
-      <a class='btn primary' href="https://www.linkedin.com/in/harsh-desai-23b5002a4/" aria-label="LinkedIn">LinkedIn</a>
-    </div>
+      <a class='btn primary' href="https://www.linkedin.com/in/harsh-desai00/" aria-label="LinkedIn">LinkedIn</a>
+    <!-- </div> -->
   </div>
   <div class="hero-photo">
     <img src="assets/profile-pic.jpg" alt="Harsh Desai Profile photo">
@@ -22,9 +22,10 @@ layout: default
 <section id="about" class="about container">
   <h2>About Me</h2>
   <p> {{site.data.about.bio}} </p>
+  <p> Click the links in the navigation bar to learn more about my work and experience! </p>
 </section>
 
-<section id="projects" class="projects container">
+<!-- <section id="projects" class="projects container">
   <h2>Projects</h2>
   <div class="grid cards">
     {% for project in site.projects %}
@@ -42,7 +43,7 @@ layout: default
       </article>
     {% endfor %}
   </div>
-</section>
+</section> -->
 
 <section id="skills" class="skills container">
   <h2>Skills</h2>
@@ -53,7 +54,7 @@ layout: default
   </div>
 </section>
 
-<section id="experience" class="experience container">
+<!-- <section id="experience" class="experience container">
   <h2>Experience</h2>
   <ul class="timeline">
     {% for item in site.data.experiences %}
@@ -69,7 +70,7 @@ layout: default
       </li>
     {% endfor %}
   </ul>
-</section>
+</section> -->
 
 <section id="contact" class="contact container">
   <h2>Contact</h2>
