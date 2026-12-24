@@ -1,5 +1,6 @@
 ---
 title: ArXiv Semantic Search
+date: 2026-07-05
 description: >
   A semantic search engine for ArXiv papers, built using Sentence Transformers, with searching capabilities enabled by FAISS and BM25.
   Implemented query expansion via Groq API to enhance search results.

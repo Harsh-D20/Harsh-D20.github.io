@@ -1,5 +1,6 @@
 ---
 title: Portfolio Site
+date: 2026-08-05
 description: >
   My personal portfolio website, hosted on GitHub Pages. 
   Integrated Jekyll to allow for easier updates.

@@ -10,7 +10,7 @@
   org: University of Maryland Institute for Advanced Computer Studies (UMIACS)
   dateRange: Sep 2025 — May 2026
   description: >
-    I worked under Professor Tom Goldstein and PhD candidate Monte Hoover on DynaGuard 2, a dynamic guardrails model for policy adherence in LLMs.
+    I worked under Monte Hoover and Professor Tom Goldstein on DynaGuard 2, a dynamic guardrails model for policy adherence in LLMs.
     I collected 200K+ AI safety and LLM interaction samples by analyzing major safety datasets such as CWEval, MT-SEC, ProSec, and RedCode, resulting in a comprehensive dataset for model training and evaluation.
     I then supported the model training phase by implementing GRPO and SFT in verl and Modal.
     Additionally, I derisked future project phases by looking into existing red-teaming frameworks such as NVIDIA's garak and Microsoft's PyRIT, resulting in informed decisions on project direction.
@@ -35,7 +35,7 @@
 
 - title: Frontend Developer and Designer
   org: Campus Coders Crew at UMD
-  dateRange: Jun 2025 — Aug 2025 (overlapping with Hack4Impact)
+  dateRange: Jun 2025 — Aug 2025
   description: >
     I was on a developer team for a campus club dedicated to providing other clubs with websites and online platforms.
     I architected 10+ components in Figma, then later implemented them into dynamic, responsive webpages with React and Tailwind CSS.

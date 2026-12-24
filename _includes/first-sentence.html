@@ -1,0 +1,18 @@
+{%- comment -%}
+  Prints the first sentence of include.text, word for word.
+  It splits on ". " but keeps going past titles such as "Dr." and "Prof.".
+{%- endcomment -%}
+{%- assign fs_parts = include.text | strip | split: '. ' -%}
+{%- assign fs_out = '' -%}
+{%- for fs_part in fs_parts -%}
+  {%- assign fs_out = fs_out | append: fs_part -%}
+  {%- if forloop.last -%}{%- break -%}{%- endif -%}
+  {%- assign fs_word = fs_part | split: ' ' | last -%}
+  {%- if fs_word == 'Dr' or fs_word == 'Prof' or fs_word == 'Mr' or fs_word == 'Ms' or fs_word == 'Mrs' or fs_word == 'St' -%}
+    {%- assign fs_out = fs_out | append: '. ' -%}
+  {%- else -%}
+    {%- assign fs_out = fs_out | append: '.' -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}
+{{- fs_out -}}
