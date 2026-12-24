@@ -1,20 +1,67 @@
 ---
 layout: default
 ---
+<section class="page-head container">
+  <h1>Education</h1>
+</section>
+
 <section id="education" class="education container">
-  <h2>Education</h2>
-  <div class="education-list">
+  {%- comment -%} Timeline hidden for now. To restore it, delete this line and the closing comment tag after the timeline's ol below.
+  {%- comment -%}
+    Timeline bar, oldest school first. Each segment's width follows the length of its
+    dateRange, and a school whose end date is still ahead gets a dashed segment.
+  {%- endcomment -%}
+  {%- assign now = site.time | date: '%s' | plus: 0 %}
+  {%- assign schools_oldest_first = site.data.education | reverse %}
+  <ol class="edu-timeline" aria-hidden="true">
+    {%- for item in schools_oldest_first %}
+      {%- assign range = item.dateRange | split: ' - ' %}
+      {%- assign range_start = range.first | date: '%s' | plus: 0 %}
+      {%- assign range_end = range.last | date: '%s' | plus: 0 %}
+      {%- assign range_days = range_end | minus: range_start | divided_by: 86400 %}
+    <li class="edu-span{% if range_end > now %} is-current{% endif %}" style="flex-grow: {{ range_days }};">
+      <span>{{ item.school }}</span>
+      <span class="edu-span-years">{{ range.first | date: '%Y' }} – {{ range.last | date: '%Y' }}</span>
+    </li>
+    {%- endfor %}
+  </ol>
+  {%- endcomment %}
+
+  <ol class="entry-list">
     {% for item in site.data.education %}
-      <div class="education-item">
-        <h3> {{ item.school }}, {{ item.city }} </h3>
-        <p> <b>Degree:</b> {{ item.degree }}, {{ item.field }} </p>
-        <p> <b>Attended:</b> {{ item.dateRange }} </p>
-        {% if item.honors %}
-          <p> <b>Honors:</b> {{ item.honors }} </p>
-        {% endif %}
-        <p> <b>Courses:</b> {{ item.courses }} </p>
-      </div>
-      <hr>
+      <li class="entry school">
+        <div class="school-id">
+          <p class="entry-date">{{ item.dateRange }}</p>
+          <h2>{{ item.school }}</h2>
+          <p class="entry-org">{{ item.city }}</p>
+          <p class="school-degree">{{ item.degree }}</p>
+          <p class="school-field">{{ item.field }}</p>
+        </div>
+        <div class="school-detail">
+          {% if item.honors %}
+            <div>
+              <h3 class="label">Honors</h3>
+              <ul class="tag-list">
+                {% assign honors = item.honors | split: ',' %}
+                {% for honor in honors %}
+                  <li class="tag tag--soft">{{ honor | strip }}</li>
+                {% endfor %}
+              </ul>
+            </div>
+          {% endif %}
+          {% if item.courses %}
+            <div>
+              <h3 class="label">Courses</h3>
+              <ul class="tag-list">
+                {% assign courses = item.courses | split: ',' %}
+                {% for course in courses %}
+                  <li class="tag">{{ course | strip }}</li>
+                {% endfor %}
+              </ul>
+            </div>
+          {% endif %}
+        </div>
+      </li>
     {% endfor %}
-  </div>
+  </ol>
 </section>

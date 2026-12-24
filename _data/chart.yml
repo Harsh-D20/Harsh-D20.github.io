@@ -1,0 +1,57 @@
+# Star chart on the home page (_includes/star-chart.html).
+#
+# Each star points at one entry, and its title, text and links come from there:
+#   project:    the project's file name in _projects/ without .md (claimtrace for claimtrace.md)
+#   experience: the entry's exact title in experiences.yml
+# label:    optional shorter name shown beside the star (default: the title up to " - ")
+# x, y:     position, x from 0 to 150 left to right, y from 0 to 100 top to bottom (the chart is 3:2)
+# size:     large or small dot
+# selected: the star whose notes show when the page loads
+
+stars:
+  - id: dynaguard
+    experience: Undergraduate Machine Learning Researcher
+    label: DynaGuard 2
+    x: 24
+    y: 38
+    size: large
+  - id: detection
+    experience: AI-Generated Media Detection System
+    x: 48
+    y: 20
+    size: large
+  - id: claimtrace
+    project: claimtrace
+    x: 76
+    y: 34
+    size: large
+    selected: true
+  - id: arxiv
+    project: arxiv-semantic-search
+    x: 58
+    y: 66
+    size: small
+  - id: robotics
+    project: virtual-assistive-robotics-module
+    x: 90
+    y: 80
+    size: small
+  - id: kompression
+    project: kompression
+    x: 118
+    y: 56
+    size: small
+  - id: chess
+    project: chess-bot
+    x: 126
+    y: 22
+    size: small
+
+# Lines between stars, by id. style: bright, faint or dashed.
+lines:
+  - { from: dynaguard, to: detection, style: bright }
+  - { from: detection, to: claimtrace, style: bright }
+  - { from: claimtrace, to: arxiv, style: dashed }
+  - { from: arxiv, to: robotics, style: faint }
+  - { from: robotics, to: kompression, style: faint }
+  - { from: kompression, to: chess, style: faint }

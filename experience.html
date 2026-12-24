@@ -1,20 +1,23 @@
 ---
 layout: default
 ---
+<section class="page-head container">
+  <h1>Missions</h1>
+</section>
+
 <section id="experience" class="experience container">
-  <h2>Experience</h2>
-  <ul class="timeline">
+  <ol class="log">
     {% for item in site.data.experiences %}
-      <li>
-        <div class="timeline-header">
-          <h3>{{ item.title }}</h3>
-          <h4>{{ item.org }}</h4>
-          <span class="timeline-date">{{ item.dateRange }}</span>
+      <li class="log-entry">
+        <p class="log-date">{{ item.dateRange }}</p>
+        <div class="log-body">
+          <h2>{{ item.title }}</h2>
+          <p class="log-org">{{ item.org }}</p>
+          <p class="log-text">
+            {{ item.description }}
+          </p>
         </div>
-        <p>
-          {{ item.description }}
-        </p>
       </li>
     {% endfor %}
-  </ul>
+  </ol>
 </section>
